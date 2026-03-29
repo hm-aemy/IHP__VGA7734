@@ -9,7 +9,7 @@
   "sealring_y": 1600,
   "repository": "https://github.com/hm-aemy/IHP__VGA7734.git",
   "pdk_version": "73ddbaef5f30dc6441c96c3e0e2e0961884298f2",
-  "process": "SG13CMOS",
+  "process": "SG13CMOS5L",
   "dependencies": {},
   "tools": {},
   "top_cell_name": "VGA7734",

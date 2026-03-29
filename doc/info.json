@@ -1,0 +1,22 @@
+{
+  "name": "VGA7734",
+  "design_type": "D",
+  "technology": "IHP",
+  "unique_id": "7734",
+  "license": "Apache-2.0",
+  "trl": 1,
+  "sealring_x": 1600,
+  "sealring_y": 1600,
+  "repository": "https://github.com/hm-aemy/IHP__VGA7734.git",
+  "pdk_version": "73ddbaef5f30dc6441c96c3e0e2e0961884298f2",
+  "process": "SG13CMOS",
+  "dependencies": {},
+  "tools": {},
+  "top_cell_name": "VGA7734",
+  "release": {
+    "version": "v.1.0.0",
+    "gds": "release/v.1.0.0/gds",
+    "netlist": "release/v.1.0.0/netlist",
+    "doc": "release/v.1.0.0/doc"
+  }
+}
